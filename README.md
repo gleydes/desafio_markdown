@@ -1,4 +1,4 @@
-# Meu Repositório de Estudos  - Git e GitHub
+# Meu Repositório de Estudos  - Git e **GitHub**
 
 ## Objetivo da Aula
 
@@ -8,4 +8,5 @@
 
 3. Fazer Alterações; []
 
-# Teste
+# **Teste**
+
