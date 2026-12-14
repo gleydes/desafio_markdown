@@ -2,11 +2,11 @@
 
 ## Objetivo da Aula
 
-1. Criar um repositorio local e adicionar ao GitHub; []
+1. Criar um repositorio local e adicionar ao GitHub; \[]
+2. Clonar um repo; \[]
+3. Fazer Alterações; \[]
 
-2. Clonar um repo; []
+# 
 
-3. Fazer Alterações; []
-
-# **Teste**
+# **by teste**
 
